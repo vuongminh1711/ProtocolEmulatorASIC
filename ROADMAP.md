@@ -3,20 +3,6 @@
 Entry for the [Jane Street protocol emulator ASIC competition](https://blog.janestreet.com/protocol-emulator-asic-competition/).
 Target: IHP 130nm CMOS5L via Tiny Tapeout, 6×4 tiles. **Deadline: Mon 18 Jan 2027** (aim to submit by Sun 17 Jan).
 
-## Team roles
-
-| Role | Owner | Responsibilities |
-|---|---|---|
-| Architecture & RTL | Dawn | ISA spec, SystemVerilog core, state machines, FIFOs, pin mapping, host interface |
-| Golden model & software | Teammate B | Python ISA simulator, assembler, protocol programs (UART/SPI/I2C/…) |
-| Verification & ASIC flow | Teammate C | cocotb harness, device models, constrained-random, SymbiYosys formal, CI, place-and-route |
-
-## Assumptions
-
-- Before exams: 5–8 h/week each. Exam period (until 28 Nov): optional, ~2 h/week.
-- After exams: ~12–15 h/week each (confirm). If closer to 8 h, drop the stretch protocol first.
-- No FPGA — hardware testing is replaced by cocotb device models, Verilator regressions and gate-level simulation.
-- **Critical rule:** the ISA spec is frozen before exam study starts (end of Week 3).
 
 ## Milestones
 
