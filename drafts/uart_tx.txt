@@ -1,0 +1,5 @@
+# Send the byte 0x4B at 115200 baud from a 60 MHz clock.
+# Allowed lines: set 0 / set 1 / wait N. Each set takes 1 clock.
+# Delete these two lines and write your own:
+set 1
+wait 100
