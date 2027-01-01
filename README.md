@@ -26,3 +26,7 @@ cd test && make && python -m pytest check_protocols.py
 ## Licence
 
 `LICENSE` is Apache 2.0, as shipped with the Tiny Tapeout template. The team can choose another open-source licence for its own design files.
+
+## Shared doc
+
+[Team working doc](https://docs.google.com/document/d/18Cwtq78jYpD6vosxAEn7aLrb_8mLdl5NIul8RsC69nk/edit)
